@@ -8,5 +8,5 @@ repo: alessiomartini/yt-transcripts
 started: 2026-11-29
 ---
 
-Prima ogni repo di appunti aveva la sua copia dello script; ora i corsi Schuller importano il nucleo comune
-e tengono solo la parte specifica del corso. Da portare: i corsi della famiglia "playlist" e gli script Whisper.
+Prima ogni repo di appunti aveva la sua copia degli script; ora tutti i 7 corsi con trascrizioni importano il nucleo comune
+(sottotitoli e Whisper) e tengono solo la parte specifica del corso.

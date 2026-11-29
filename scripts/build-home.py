@@ -42,6 +42,8 @@ SECTIONS = [
     ('Amsterdam', [('eating-amsterdam', []), ('amsterdam-events', [])]),
     ('Studio e corsi', [
         ('anki-decks', ['flash-cards-app']), ('study-pdfs', []), ('conceptual-map-physics-math', []),
+        ('lecture-notes-schuller-geometric-anatomy', ['lecture-notes-schuller-quantum', 'lecture-notes-schuller-gravity-and-light',
+         'lecture-notes-schuller-mechanik', 'archive-schuller-sources']),
         ('lecture-notes-dynamical-systems-data', []), ('notebooks-ml-and-deep-learning', []),
         ('ethical-hacking', []), ('diritti-cittadini-europei', [])]),
     ('Altri progetti', [('mountain-huts-map', [])]),
@@ -83,6 +85,8 @@ PDFS = {  # PDF copiati in Dropbox
 EXTRA = {  # progetti senza scheda ne' README adatto
     'archive-bsc-thesis-scale-anomaly': dict(title='Tesi triennale (archivio)', status='finito', type='ricerca',
         desc='Archivio della tesi triennale sulla scale anomaly in meccanica quantistica.'),
+    'archive-schuller-sources': dict(title='Schuller: inventario (archivio)', status='finito', type='altro',
+        desc='Inventario SOURCES.md e download unici (paper, audio dei talk, interviste) dei corsi di Schuller (solo locale).'),
     'snapshots-psicologia-personale': dict(title='Snapshot psicologici', status='attivo', type='dati',
         desc='Fotografie periodiche di me stesso (solo locale, non e un repo git).'),
     'music-library-offline': dict(title='Music Library Offline', status='attivo', type='dati',

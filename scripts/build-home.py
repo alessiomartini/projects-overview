@@ -45,7 +45,7 @@ SECTIONS = [
         ('lecture-notes-dynamical-systems-data', []), ('notebooks-ml-and-deep-learning', []),
         ('ethical-hacking', []), ('diritti-cittadini-europei', [])]),
     ('Altri progetti', [('mountain-huts-map', [])]),
-    ('Strumenti', [('google-tasks', []), ('grocery-list', []), ('google-photos-cleanup', [])]),
+    ('Strumenti', [('google-tasks', []), ('grocery-list', []), ('google-photos-cleanup', []), ('yt-transcripts', [])]),
     ('Archivio (università e scuola)', [
         ('msc-thesis-non-invertible-symmetries', []), ('msc-liquid-fragmentation-report', []),
         ('msc-non-equilibrium-statistical-mechanics', []), ('msc-hydrodynamics-homework', []),

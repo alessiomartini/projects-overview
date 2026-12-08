@@ -44,7 +44,7 @@ SECTIONS = [
         ('diario-apprendimento', []), ('anki-decks', ['flash-cards-app']), ('study-pdfs', []), ('conceptual-map-physics-math', []),
         ('lecture-notes-schuller-geometric-anatomy', ['lecture-notes-schuller-quantum', 'lecture-notes-schuller-gravity-and-light',
          'lecture-notes-schuller-mechanik', 'archive-schuller-sources']),
-        ('lecture-notes-dynamical-systems-data', []), ('notebooks-ml-and-deep-learning', []),
+        ('lecture-notes-dynamical-systems-data', []), ('notebooks-ml-and-deep-learning', []), ('numpy-transformer', []),
         ('ethical-hacking', []), ('diritti-cittadini-europei', [])]),
     ('Altri progetti', [('mountain-huts-map', [])]),
     ('Strumenti', [('google-tasks', []), ('grocery-list', []), ('google-photos-cleanup', []), ('yt-transcripts', [])]),

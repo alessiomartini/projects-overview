@@ -81,7 +81,6 @@ PDFS = {  # PDF copiati in Dropbox
     'msc-thesis-non-invertible-symmetries': [('Tesi', 'Tesi-e-CV/MSc thesis.pdf'), ('Slide', 'Tesi-e-CV/MSc thesis - presentation.pdf')],
     'personal-cv-resume': [('CV', 'Tesi-e-CV/CV/CV_general.pdf'), ('CV AM', 'Tesi-e-CV/CV/CV_am.pdf'), ('CV energy', 'Tesi-e-CV/CV/CV_energy.pdf'),
                            ('CV prop', 'Tesi-e-CV/CV/CV_prop.pdf')],
-    'study-pdfs': [('Mappa', 'Studio/MAPPA.html')],
 }
 EXTRA = {  # progetti senza scheda ne' README adatto
     'archive-bsc-thesis-scale-anomaly': dict(title='Tesi triennale (archivio)', status='finito', type='ricerca',

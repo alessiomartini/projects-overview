@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]            # Projects_Git
 CARDS = ROOT / 'projects-overview' / 'data' / 'projects'
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'home.html'
-DB = 'file:///E:/Alessio/Dropbox/Tesi-e-CV/'
+DB = 'file:///E:/Alessio/Dropbox/'
 PAGES = 'https://alessiomartini.github.io/'
 
 # (sezione, [(progetto, [figli...]), ...])
@@ -73,14 +73,15 @@ LOCAL = {  # pagine locali generate dai progetti (cartella -> [(etichetta, file)
     'life-log': [('Life Log', 'index.html'), ('Finanze', 'finanze.html'), ('Claude', 'claude.html')],
 }
 PDFS = {  # PDF copiati in Dropbox
-    'mit-18642-lecture-notes': [('PDF', 'Lecture notes - MIT 18.642 Math Finance.pdf')],
-    'lecture-notes-dynamical-systems-data': [('PDF', 'Lecture notes - Dynamical Systems and Data.pdf')],
+    'mit-18642-lecture-notes': [('PDF', 'Studio/finanza/Lecture notes - MIT 18.642 Math Finance.pdf')],
+    'lecture-notes-dynamical-systems-data': [('PDF', 'Studio/ml-dl/ml-e-fisica/Lecture notes - Dynamical Systems and Data.pdf')],
     'lecture-notes-economics-of-money-and-banking-Perry-Mehrling':
-        [('PDF', 'Lecture notes - Economics of Money and Banking (Mehrling).pdf')],
-    'notebooks-econophysics-benzaquen': [('PDF', 'Econophysics - Modelling Financial Markets.pdf')],
-    'msc-thesis-non-invertible-symmetries': [('Tesi', 'MSc thesis.pdf'), ('Slide', 'MSc thesis - presentation.pdf')],
-    'personal-cv-resume': [('CV', 'CV/CV_general.pdf'), ('CV AM', 'CV/CV_am.pdf'), ('CV energy', 'CV/CV_energy.pdf'),
-                           ('CV prop', 'CV/CV_prop.pdf')],
+        [('PDF', 'Studio/economia/Lecture notes - Economics of Money and Banking (Mehrling).pdf')],
+    'notebooks-econophysics-benzaquen': [('PDF', 'Studio/finanza/Econophysics - Modelling Financial Markets.pdf')],
+    'msc-thesis-non-invertible-symmetries': [('Tesi', 'Tesi-e-CV/MSc thesis.pdf'), ('Slide', 'Tesi-e-CV/MSc thesis - presentation.pdf')],
+    'personal-cv-resume': [('CV', 'Tesi-e-CV/CV/CV_general.pdf'), ('CV AM', 'Tesi-e-CV/CV/CV_am.pdf'), ('CV energy', 'Tesi-e-CV/CV/CV_energy.pdf'),
+                           ('CV prop', 'Tesi-e-CV/CV/CV_prop.pdf')],
+    'study-pdfs': [('Mappa', 'Studio/MAPPA.html')],
 }
 EXTRA = {  # progetti senza scheda ne' README adatto
     'archive-bsc-thesis-scale-anomaly': dict(title='Tesi triennale (archivio)', status='finito', type='ricerca',

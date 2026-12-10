@@ -8,4 +8,4 @@ repo: alessiomartini/flash-cards-app
 started: 2026-08-27
 ---
 
-Il repo resta per le cose che Anki non copre. Fa parte di [Anki decks](anki-decks.md).
+Il repo è archiviato su GitHub (sola lettura, dal 2026-12-10) e non ha più una copia locale. Fa parte di [Anki decks](anki-decks.md).

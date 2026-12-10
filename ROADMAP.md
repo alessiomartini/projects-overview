@@ -43,6 +43,7 @@ Calendar with commits (2026-10-19): `scripts/fetch-repos.mjs` collects the commi
 Special section names (2026-11-21): the parser accepts `## Ideas`/`## Idee` and `## Decisions and things tried`/`## Decisions`/`## Decisioni e cose provate` (checkboxes in the decisions section are ignored), plus `## Log`.
 
 ## Log
+- 2026-12-10: 🤖 repo check: flash-cards-app archived on GitHub and removed locally (card updated); NN-from-scratch notebooks moved to notebooks-ml-and-deep-learning.
 - 2026-11-21: 🤖 Docs cleanup: translated README, CLAUDE.md, ROADMAP, templates and automation prompts to English (improved the prompts: duplicate check, stop rules, clearer lock rule); parser now accepts the English special sections `## Ideas` and `## Decisions and things tried`, with tests. Audit of instructions, README and ROADMAP of all repos; new rule: projects in English or bilingual EN/IT, list of repos to fix. 🤖 Site UI translated to English (routes and data values unchanged). 🤖 Evening sprint: ROADMAPs of 25 repos and the eating-amsterdam README translated to English; site UI in English.
 - 2026-11-14: site notes sorted; grocery-list is no longer paused (used often); idea for a sauna map in `data/inbox/`
 - 2026-11-07: 🤖 ticked "Replace the example projects": `data/projects/` now holds only real cards, no examples.

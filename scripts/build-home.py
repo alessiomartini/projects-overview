@@ -35,7 +35,7 @@ SECTIONS = [
         ('cassaforte-dati-personali', []), ('film-salvati', []), ('storie-raccontate', [])]),
     ('Lavoro', [('job-research-website', []), ('notebooks-ercot-power-market', []), ('notebooks-electricity-price-forecasting', []), ('us-power-map', []), ('personal-cv-resume', ['lattice-ml-symmetries']), ('alessiomartini.github.io', [])]),
     ('Finanza e quant', [('markets-first-principles', [
-        'mit-18642-lecture-notes', 'lecture-notes-economics-of-money-and-banking-Perry-Mehrling',
+        'lecture-notes-mit-18642-math-finance', 'lecture-notes-mehrling-money-and-banking',
         'notebooks-econophysics-benzaquen', 'wikipedia-attention-etf-volatility']), ('mental-math', [])]),
     ('Capire il mondo', [('capire-il-mondo', ['geopolitics-atlas', 'world-economies-map', 'realtime-earth', 'analisi-figure-politiche'])]),
     ('Musica', [('music-library', ['music-library-offline']), ('ear-training', [])]),
@@ -44,7 +44,7 @@ SECTIONS = [
         ('diario-apprendimento', []), ('anki-decks', ['flash-cards-app']), ('study-pdfs', []), ('conceptual-map-physics-math', []),
         ('lecture-notes-schuller-geometric-anatomy', ['lecture-notes-schuller-quantum', 'lecture-notes-schuller-gravity-and-light',
          'lecture-notes-schuller-mechanik', 'archive-schuller-sources']),
-        ('lecture-notes-dynamical-systems-data', []), ('notebooks-ml-and-deep-learning', []), ('numpy-transformer', []),
+        ('lecture-notes-brunton-dynamical-systems-data', []), ('notebooks-ml-and-deep-learning', []), ('numpy-transformer', []),
         ('ethical-hacking', []), ('diritti-cittadini-europei', [])]),
     ('Altri progetti', [('mountain-huts-map', [])]),
     ('Strumenti', [('google-tasks', []), ('grocery-list', []), ('google-photos-cleanup', []), ('yt-transcripts', [])]),
@@ -73,9 +73,9 @@ LOCAL = {  # pagine locali generate dai progetti (cartella -> [(etichetta, file)
     'life-log': [('Life Log', 'index.html'), ('Finanze', 'finanze.html'), ('Claude', 'claude.html')],
 }
 PDFS = {  # PDF copiati in Dropbox
-    'mit-18642-lecture-notes': [('PDF', 'Studio/finanza/Lecture notes - MIT 18.642 Math Finance.pdf')],
-    'lecture-notes-dynamical-systems-data': [('PDF', 'Studio/ml-dl/ml-e-fisica/Lecture notes - Dynamical Systems and Data.pdf')],
-    'lecture-notes-economics-of-money-and-banking-Perry-Mehrling':
+    'lecture-notes-mit-18642-math-finance': [('PDF', 'Studio/finanza/Lecture notes - MIT 18.642 Math Finance.pdf')],
+    'lecture-notes-brunton-dynamical-systems-data': [('PDF', 'Studio/ml-dl/ml-e-fisica/Lecture notes - Dynamical Systems and Data.pdf')],
+    'lecture-notes-mehrling-money-and-banking':
         [('PDF', 'Studio/economia/Lecture notes - Economics of Money and Banking (Mehrling).pdf')],
     'notebooks-econophysics-benzaquen': [('PDF', 'Studio/finanza/Econophysics - Modelling Financial Markets.pdf')],
     'msc-thesis-non-invertible-symmetries': [('Tesi', 'Tesi-e-CV/MSc thesis.pdf'), ('Slide', 'Tesi-e-CV/MSc thesis - presentation.pdf')],

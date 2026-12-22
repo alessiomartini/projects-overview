@@ -32,7 +32,7 @@ SECTIONS = [
     ('Vita e dati personali', [
         ('life-log', ['PENSIERI', 'personal-healthcare', 'snapshots-psicologia-personale', 'self-quantification',
                       'morning-brief']),
-        ('cassaforte-dati-personali', []), ('film-salvati', []), ('storie-raccontate', [])]),
+        ('cassaforte-dati-personali', []), ('film-salvati', []), ('book-library', []), ('storie-raccontate', [])]),
     ('Lavoro', [('job-research-website', []), ('notebooks-ercot-power-market', []), ('notebooks-electricity-price-forecasting', []), ('us-power-map', []), ('personal-cv-resume', ['lattice-ml-symmetries']), ('alessiomartini.github.io', [])]),
     ('Finanza e quant', [('markets-first-principles', [
         'lecture-notes-mit-18642-math-finance', 'lecture-notes-mehrling-money-and-banking',

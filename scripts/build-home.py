@@ -7,7 +7,7 @@ RIGENERARE (dopo aver aggiunto/spostato un progetto o cambiato una scheda/ROADMA
 Solo libreria standard, niente rete e niente `gh`.
 
 DA DOVE VENGONO I DATI
-  - cartelle di Projects_Git (una = un progetto); GitHub dal `git remote origin` (URL letto da .git/config)
+  - cartelle di Projects_Git (una = un progetto) + schede con `repo:` senza copia locale (finiti, solo su GitHub); GitHub dal `git remote origin` (URL letto da .git/config)
   - scheda `projects-overview/data/projects/<slug>.md` (titolo, summary, status, kind, tags), collegata alla
     cartella tramite il campo `repo:`; senza scheda: titolo dal nome cartella, descrizione dal README
   - percentuale: checkbox del ROADMAP.md fuori da "## Idee"/"## Ideas", "## Decisioni.../## Decisions..." e "## Log" (stessa regola di projects-overview)
@@ -83,7 +83,7 @@ PDFS = {  # PDF copiati in Dropbox
                            ('CV prop', 'Tesi-e-CV/CV/CV_prop.pdf')],
 }
 EXTRA = {  # progetti senza scheda ne' README adatto
-    'archive-bsc-thesis-scale-anomaly': dict(title='Tesi triennale (archivio)', status='finito', type='ricerca',
+    'archive-bsc-thesis-scale-anomaly': dict(repo='alessiomartini/archive-bsc-thesis-scale-anomaly', title='Tesi triennale (archivio)', status='finito', type='ricerca',
         desc='Archivio della tesi triennale sulla scale anomaly in meccanica quantistica.'),
     'archive-schuller-sources': dict(title='Schuller: inventario (archivio)', status='finito', type='altro',
         desc='Inventario SOURCES.md e download unici (paper, audio dei talk, interviste) dei corsi di Schuller (solo locale).'),
@@ -182,6 +182,15 @@ def main():
             status=x.get('status') or STATUS.get(d.get('status'), 'attivo'), type=x.get('type') or ptype(name, d),
             tags=d.get('tags', []), folder=folder, github=rem, pct=percent(folder),
             live=d.get('url') or LIVE.get(name))
+    here = {p['github'] for p in projects.values()}
+    for d in [*cards.values(), *EXTRA.values()]:  # repo solo su GitHub, senza copia locale
+        rem = d.get('repo')
+        if rem and rem not in here:
+            name = rem.split('/')[-1]
+            projects[name] = dict(title=d['title'], desc=d.get('summary') or d.get('desc', ''),
+                                  status=STATUS.get(d['status'], d['status']), type=d.get('type') or ptype(name, d),
+                                  tags=d.get('tags', []), folder=None, github=rem, pct=None,
+                                  live=d.get('url') or LIVE.get(name))
     for slug, d in cards.items():  # idee senza cartella
         if not d.get('repo') and slug not in folders:
             projects[slug] = dict(title=d['title'], desc=d.get('summary', ''), status=STATUS.get(d.get('status'), 'idea'),

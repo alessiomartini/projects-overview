@@ -1,12 +1,11 @@
 ---
 title: "Projects Overview"
 status: in-corso
-kind: web
-summary: "Questo sito: una panoramica di tutti i miei progetti, con avanzamento automatico dai repo."
-tags: [web, astro]
+kind: strumento
+summary: "Schede, priorità e inbox di tutti i miei progetti; alimentano la home locale (sito spento il 2026-12-22)."
+tags: [dati]
 repo: alessiomartini/projects-overview
 started: 2026-10-15
 ---
 
-Sito statico (Astro) pubblicato su GitHub Pages. I dati stanno in `data/`, l'avanzamento
-arriva dal `ROADMAP.md` di ogni repo collegato.
+I dati stanno in `data/`; `scripts/build-home.py` genera la home locale. Il sito Astro è spento dal 2026-12-22.

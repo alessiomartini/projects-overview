@@ -36,6 +36,8 @@
 - [ ] Calendar: year selector / scrolling beyond the last 12 months
 
 ## Decisions and things tried
+Website switched off (2026-12-22): it duplicated the local `home.html` and was barely used to write (about 4 commits, all in October). Pages removed and `deploy.yml` disabled; code, cards, priority and inbox stay. The "All projects" link of the notes widget now goes to https://alessiomartini.github.io/projects.html in every site. How to switch it back on: README.
+
 Calendar (`/calendario`): counts only the `## Log` entries of the ROADMAP.md files (the same data already read for progress), not commits. For private repos with hidden details the day is counted but the text shows "(dettagli privati)". The grid is computed at build time, so it updates on every site rebuild.
 
 Calendar with commits (2026-10-19): `scripts/fetch-repos.mjs` collects the commits of the last year on the default branch (up to 1000, paginated) aggregated by UTC day into `commitDays`; if the call fails the repo stays valid without commits. Privacy (the site repo is public): for private repos, with unknown privacy or tagged `personale`, only daily counts are stored and shown, never messages, files or authors (for private repos the messages are not even written to `repos.json`); for public non-`personale` repos the first line of the message is shown. The filters (project, kind) are client-side; days with commits only are tinted green. Commits are counted on the default branch only.
@@ -43,6 +45,7 @@ Calendar with commits (2026-10-19): `scripts/fetch-repos.mjs` collects the commi
 Special section names (2026-11-21): the parser accepts `## Ideas`/`## Idee` and `## Decisions and things tried`/`## Decisions`/`## Decisioni e cose provate` (checkboxes in the decisions section are ignored), plus `## Log`.
 
 ## Log
+- 2026-12-22: 🤖 website switched off (GitHub Pages removed, scheduled deploy disabled); links to it replaced in 19 repos.
 - 2026-12-22: 🤖 14 finished repos (bsc-*, msc-*, 4 archive-*, ear-training) removed from the local machine after checking they are fully on GitHub; `build-home.py` now also lists repos that have no local folder.
 - 2026-12-10: 🤖 repo check: flash-cards-app archived on GitHub and removed locally (card updated); NN-from-scratch notebooks moved to notebooks-ml-and-deep-learning.
 - 2026-11-21: 🤖 Docs cleanup: translated README, CLAUDE.md, ROADMAP, templates and automation prompts to English (improved the prompts: duplicate check, stop rules, clearer lock rule); parser now accepts the English special sections `## Ideas` and `## Decisions and things tried`, with tests. Audit of instructions, README and ROADMAP of all repos; new rule: projects in English or bilingual EN/IT, list of repos to fix. 🤖 Site UI translated to English (routes and data values unchanged). 🤖 Evening sprint: ROADMAPs of 25 repos and the eating-amsterdam README translated to English; site UI in English.

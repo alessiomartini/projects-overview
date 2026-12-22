@@ -1,8 +1,8 @@
 # Roadmap
 
 <!--
-Single file for the project's future and past, read by Projects Overview
-(https://alessiomartini.github.io/projects-overview/). Sections:
+Single file for the project's future and past, read by projects-overview
+(scripts/build-home.py, local home page). Sections:
 - "## <phase>": checkboxes "- [ ]" / "- [x]", they give the progress percentage
 - "## Ideas": checkboxes, shown separately, NOT counted in the percentage
 - "## Decisions and things tried": prose (discarded/postponed and why, tried and reverted, known limits and bugs);

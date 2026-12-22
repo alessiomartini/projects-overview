@@ -2,7 +2,10 @@
 
 Overview of all my projects (ideas, in progress, paused, finished) with progress that updates itself. The site UI is in English (route names and frontmatter values such as `in-corso` stay Italian).
 
-🌐 **https://alessiomartini.github.io/projects-overview/**
+> **The website is switched off since 2026-12-22** (GitHub Pages removed, `deploy.yml` disabled): it duplicated the local `home.html`.
+> The repo stays as the data source: `data/` (cards, priority, inbox) feeds `scripts/build-home.py` (`E:\Alessio\Projects_Git\home.html`) and the assistant in `automation/`.
+> The parts below about the site, its setup and edit mode are historical. To switch it back on: *Settings → Pages → Source: GitHub Actions*,
+> then `gh workflow enable deploy.yml` and `gh workflow run deploy.yml`.
 
 - **Automatic progress**: for projects linked to a GitHub repo, the site reads its `ROADMAP.md`
   (checkboxes give the percentage, the `## Log` section gives the diary) and the commit activity. Claude Code updates that file at the end of a session.

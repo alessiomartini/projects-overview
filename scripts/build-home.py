@@ -60,7 +60,7 @@ SECTIONS = [
 LIVE = {  # sito online (le schede con `url:` lo danno da sole)
     'alessiomartini.github.io': PAGES,
     'music-library': PAGES + 'music-library/', 'conceptual-map-physics-math': PAGES + 'conceptual-map-physics-math/',
-    'geopolitics-atlas': PAGES + 'geopolitics-atlas/', 'film-salvati': PAGES + 'film-salvati/',
+    'geopolitics-atlas': PAGES + 'geopolitics-atlas/', 'film-salvati': PAGES + 'film-salvati/', 'book-library': PAGES + 'book-library/',
     'markets-first-principles': PAGES + 'markets-first-principles/', 'ear-training': PAGES + 'ear-training/',
     'eating-amsterdam': PAGES + 'eating-amsterdam/', 'amsterdam-events': PAGES + 'amsterdam-events/',
     'realtime-earth': 'https://realtime-earth.alemarti-2001.workers.dev/',

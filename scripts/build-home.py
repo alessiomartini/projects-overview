@@ -39,7 +39,7 @@ SECTIONS = [
         'notebooks-econophysics-benzaquen', 'wikipedia-attention-etf-volatility']), ('mental-math', [])]),
     ('Capire il mondo', [('capire-il-mondo', ['geopolitics-atlas', 'world-economies-map', 'realtime-earth', 'analisi-figure-politiche'])]),
     ('Musica', [('music-library', ['music-library-offline']), ('ear-training', [])]),
-    ('Amsterdam', [('eating-amsterdam', []), ('amsterdam-events', [])]),
+    ('Amsterdam', [('eating-amsterdam', []), ('amsterdam-events', []), ('amsterdam-geography', [])]),
     ('Studio e corsi', [
         ('diario-apprendimento', []), ('anki-decks', ['flash-cards-app']), ('study-pdfs', []), ('conceptual-map-physics-math', []),
         ('lecture-notes-schuller-geometric-anatomy', ['lecture-notes-schuller-quantum', 'lecture-notes-schuller-gravity-and-light',

@@ -36,7 +36,7 @@ SECTIONS = [
     ('Lavoro', [('job-research-website', []), ('notebooks-ercot-power-market', []), ('notebooks-electricity-price-forecasting', []), ('us-power-map', []), ('personal-cv-resume', ['lattice-ml-symmetries']), ('alessiomartini.github.io', [])]),
     ('Finanza e quant', [('markets-first-principles', [
         'lecture-notes-mit-18642-math-finance', 'lecture-notes-mehrling-money-and-banking',
-        'notebooks-econophysics-benzaquen', 'wikipedia-attention-etf-volatility']), ('mental-math', [])]),
+        'notebooks-econophysics-benzaquen', 'wikipedia-attention-etf-volatility']), ('independent-quant-trading', []), ('mental-math', [])]),
     ('Capire il mondo', [('capire-il-mondo', ['geopolitics-atlas', 'world-economies-map', 'realtime-earth', 'analisi-figure-politiche'])]),
     ('Musica', [('music-library', ['music-library-offline']), ('ear-training', [])]),
     ('Amsterdam', [('eating-amsterdam', []), ('amsterdam-events', []), ('amsterdam-geography', [])]),

@@ -47,7 +47,7 @@ SECTIONS = [
         ('lecture-notes-brunton-dynamical-systems-data', []), ('notebooks-ml-and-deep-learning', []), ('numpy-transformer', []),
         ('ethical-hacking', []), ('diritti-cittadini-europei', [])]),
     ('Altri progetti', [('mountain-huts-map', [])]),
-    ('Strumenti', [('google-tasks', []), ('grocery-list', []), ('google-photos-cleanup', []), ('yt-transcripts', [])]),
+    ('Strumenti', [('google-tasks', []), ('grocery-list', []), ('google-photos-cleanup', []), ('yt-transcripts', []), ('corsa-obd', [])]),
     ('Archivio (università e scuola)', [
         ('msc-thesis-non-invertible-symmetries', []), ('msc-liquid-fragmentation-report', []),
         ('msc-non-equilibrium-statistical-mechanics', []), ('msc-hydrodynamics-homework', []),

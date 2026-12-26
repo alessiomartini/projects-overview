@@ -6,4 +6,5 @@ summary: "Appunti LaTeX della playlist di Steve Brunton sul machine learning inf
 tags: [appunti, fisica, machine-learning, latex]
 repo: alessiomartini/lecture-notes-brunton-physics-ml
 started: 2026-11-09
+finished: 2026-12-26
 ---
